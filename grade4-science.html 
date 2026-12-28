@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 4 Natural Sciences & Technology</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f6fc;
+  color: #172033;
+}
+header {
+  background: #174a8b;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+header h1 {
+  margin: 0;
+}
+.home {
+  display: block;
+  background: white;
+  padding: 15px;
+  color: #174a8b;
+  text-decoration: none;
+  font-weight: bold;
+}
+main {
+  padding: 20px;
+}
+.welcome, .category {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+.category h3 {
+  color: #174a8b;
+}
+.category p {
+  line-height: 1.6;
+}
+footer {
+  background: #174a8b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>LIKUSASALAKHO</h1>
+<p>GRADE 4</p>
+<h2>Natural Sciences & Technology</h2>
+<p>Isayensi Yemvelo NeTheknoloji</p>
+</header>
+
+<a class="home" href="grade4.html">
+← Back to Grade 4 / Buyela kuLibanga 4
+</a>
+
+<main>
+
+<div class="welcome">
+<h2>Welcome / Siyakwamukela</h2>
+<p>Explore the world of science and technology.</p>
+<p>Hlola umhlaba wesayensi netheknoloji.</p>
+</div>
+
+<h2>Our Learning Resources / Tinsita Tekufundza</h2>
+
+<div class="category">
+<h3>Emanotsi – Learning Notes</h3>
+<p>Read educational notes and explanations.</p>
+<p>Fundza emanotsi netinchazelo tekufundza.</p>
+</div>
+
+<div class="category">
+<h3>Ema-experiment – Experiments</h3>
+<p>Discover science through practical activities.</p>
+<p>Hlola isayensi ngemisebenti lephatsekako.</p>
+</div>
+
+<div class="category">
+<h3>Emadayagramu – Diagrams</h3>
+<p>Study pictures and scientific diagrams.</p>
+<p>Fundza usebentisa titfombe nemadayagramu.</p>
+</div>
+
+<div class="category">
+<h3>Emakhwizi – Quizzes</h3>
+<p>Test your knowledge and understanding.</p>
+<p>Hlola lwati lwakho nekuvisisa kwakho.</p>
+</div>
+
+</main>
+
+<footer>
+<p>LIKUSASALAKHO</p>
+<p>Learning • Teaching • Community</p>
+</footer>
+
+</body>
+</html>
