@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Likusasalakho - Grade 6 Reading</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f6fc;
+  color: #172033;
+}
+
+header {
+  background: #174a8b;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.home {
+  display: block;
+  background: white;
+  color: #174a8b;
+  padding: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  padding: 20px;
+}
+
+.welcome, .activity {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.welcome {
+  text-align: center;
+}
+
+.passage {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  line-height: 1.7;
+}
+
+.question {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+button {
+  background: #174a8b;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#result {
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+footer {
+  background: #174a8b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>LIKUSASALAKHO</h1>
+<p>GRADE 6 SISWATI</p>
+<p>Learning • Teaching • Community</p>
+</header>
+
+<a class="home" href="grade6-siswati.html">
+← Back to Grade 6 SiSwati
+</a>
+
+<main>
+
+<div class="welcome">
+<h2>Kufundza Nekwehlwaya</h2>
+<p>Fundza imibhalo uphendvule imibuto.</p>
+<p><strong>Imfundvo ivula ematfuba.</strong></p>
+</div>
+
+<h2>Indzaba: Lusuku Lwekuhlanyela</h2>
+
+<div class="passage">
+<p>
+Ngalelinye lilanga ekuseni, bafundzi basebangeni lesitfupha
+baya ensimini yesikolo. Babehamba kanye nemfundzisi wabo.
+Bebayohlanyela tihlahla letahlukahlukene.
+</p>
+
+<p>
+Umfundzisi wabachazela kutsi tihlahla tibalulekile
+ngobe tisinika umoya lomuhle, titselo kanye nemtfunti.
+Bafundzi basebenta ngekubambisana futsi banisela
+tihlahla ngemuva kwekutihlanyela.
+</p>
+
+<p>
+Ekupheleni kwelusuku, bonkhe bafundzi bajabula
+ngobe bebente umsebenti lomuhle lowasita imvelo.
+</p>
+</div>
+
+<h2>Imibuto Yekuvisisa</h2>
+<p>Fundza lendzaba bese ukhetsa imphendvulo lefanele.</p>
+
+<div class="question">
+<p><strong>1. Bafundzi bebangabani?</strong></p>
+<label><input type="radio" name="q1" value="a"> Bebasebangeni lesine.</label><br>
+<label><input type="radio" name="q1" value="b"> Bebasebangeni lesitfupha.</label><br>
+<label><input type="radio" name="q1" value="c"> Bebasebangeni lesikhombisa.</label>
+</div>
+
+<div class="question">
+<p><strong>2. Baya kuphi bafundzi?</strong></p>
+<label><input type="radio" name="q2" value="a"> Ensimini yesikolo.</label><br>
+<label><input type="radio" name="q2" value="b"> Esitolo.</label><br>
+<label><input type="radio" name="q2" value="c"> Ekhaya.</label>
+</div>
+
+<div class="question">
+<p><strong>3. Yini lebeyenta tihlahla tibaluleke?</strong></p>
+<label><input type="radio" name="q3" value="a"> Tenta umsindvo.</label><br>
+<label><input type="radio" name="q3" value="b"> Tisinika umoya, titselo nemtfunti.</label><br>
+<label><input type="radio" name="q3" value="c"> Tenta kutsi kube mnyama.</label>
+</div>
+
+<div class="question">
+<p><strong>4. Bafundzi benta njani umsebenti wabo?</strong></p>
+<label><input type="radio" name="q4" value="a"> Bebangabambisani.</label><br>
+<label><input type="radio" name="q4" value="b"> Bebadlala kuphela.</label><br>
+<label><input type="radio" name="q4" value="c"> Bebasebenta ngekubambisana.</label>
+</div>
+
+<div class="question">
+<p><strong>5. Yini lesiyifundzako kulendzaba?</strong></p>
+<label><input type="radio" name="q5" value="a"> Kufanele sivikele imvelo.</label><br>
+<label><input type="radio" name="q5" value="b"> Kufanele sigawule tonkhe tihlahla.</label><br>
+<label><input type="radio" name="q5" value="c"> Kufanele singatihlanyeli tihlahla.</label>
+</div>
+
+<button onclick="checkAnswers()">Hlola Timphendvulo</button>
+
+<div id="result"></div>
+
+</main>
+
+<footer>
+<p>LIKUSASALAKHO</p>
+<p>Imfundvo ivula ematfuba.</p>
+</footer>
+
+<script>
+function checkAnswers() {
+  const answers = {
+    q1: "b",
+    q2: "a",
+    q3: "b",
+    q4: "c",
+    q5: "a"
+  };
+
+  let score = 0;
+
+  for (let question in answers) {
+    let selected = document.querySelector(
+      'input[name="' + question + '"]:checked'
+    );
+
+    if (selected && selected.value === answers[question]) {
+      score++;
+    }
+  }
+
+  document.getElementById("result").innerHTML =
+    "Uphumelele ku " + score + " / 5 emamaki.";
+}
+</script>
+
+</body>
+</html>
