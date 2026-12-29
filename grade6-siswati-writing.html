@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Likusasalakho - Grade 6 SiSwati Writing</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f2f6fc;
+  color: #263238;
+}
+header {
+  background: #174a8b;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+header h2 { margin: 5px; }
+.home {
+  display: block;
+  background: white;
+  padding: 15px;
+  color: #174a8b;
+  text-decoration: none;
+  font-weight: bold;
+}
+main { padding: 20px; }
+.welcome, .lesson, .activity {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+.welcome { text-align: center; }
+h2, h3 { color: #174a8b; }
+.question {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+textarea {
+  width: 100%;
+  min-height: 140px;
+  box-sizing: border-box;
+  padding: 12px;
+  font-family: Arial;
+  font-size: 16px;
+}
+button {
+  background: #174a8b;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+footer {
+  background: #174a8b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>LIKUSASALAKHO</h2>
+<p>GRADE 6 SISWATI</p>
+<p>Learning • Teaching • Community</p>
+</header>
+
+<a class="home" href="grade6-siswati.html">← Back to Grade 6 SiSwati</a>
+
+<main>
+
+<div class="welcome">
+<h2>Kubhala Nekwetfula</h2>
+<p>Prakthiza kubhala imibhalo leyehlukene.</p>
+<strong>Imfundvo ivula ematfuba.</strong>
+</div>
+
+<div class="lesson">
+<h3>Sifundvo: Kubhala Indzaba</h3>
+<p><strong>Sihloko:</strong> Lusuku Lwami Lwekujabula</p>
+<p>Kubhala indzaba kusisita kutsi sichaze tintfo letentekile, imicabango kanye nemiva yetfu.</p>
+
+<h3>Tinyatselo tekubhala</h3>
+<ol>
+<li>Khetsa sihloko sendzaba.</li>
+<li>Cabanga ngemibono yakho.</li>
+<li>Hlela imibono yakho ngekulandzelana.</li>
+<li>Bhala imisho lephelele.</li>
+<li>Hlola sipelingi netimphawu tekubhala.</li>
+</ol>
+</div>
+
+<div class="activity">
+<h3>Umsebenti Wekubhala</h3>
+<p>Bhala indzaba lenesihloko lesitsi <strong>Lusuku Lwami Lwekujabula.</strong></p>
+<p>Indzaba yakho kufanele ibe nemisho lelishumi kuya kulelishumi nesihlanu.</p>
+
+<textarea id="writing" placeholder="Cala kubhala indzaba yakho lapha..."></textarea>
+
+<p><strong>Khumbula:</strong> Sebentisa bofeleba, timphawu tekubhala kanye nemisho lephelele.</p>
+
+<button onclick="checkWriting()">Hlola Umsebenti</button>
+<p id="result"></p>
+</div>
+
+</main>
+
+<footer>
+<p>LIKUSASALAKHO</p>
+<p>Imfundvo ivula ematfuba.</p>
+</footer>
+
+<script>
+function checkWriting() {
+  let answer = document.getElementById("writing").value.trim();
+  let words = answer.split(/\s+/).filter(Boolean).length;
+
+  if (words < 30) {
+    document.getElementById("result").innerText =
+      "Chubeka ubhale. Zama kufinyelela emagama langu-30 noma ngetulu.";
+  } else {
+    document.getElementById("result").innerText =
+      "Wente kahle! Bhala futsi uhlole sipelingi netimphawu tekubhala.";
+  }
+}
+</script>
+
+</body>
+</html>
